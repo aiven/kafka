@@ -8,6 +8,7 @@ on:
       - 'main'
       # Match release branches (inkless-X.Y) only; release-prep and sync branches get CI from their PRs.
       - 'inkless-[0-9]+.[0-9]+'
+      - 'aiven-patches/**'
   pull_request:
     # Draft PRs already run the full workflow, so ready_for_review would re-run the same SHA.
     types: [ opened, synchronize, reopened ]
