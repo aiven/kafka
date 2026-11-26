@@ -23,6 +23,7 @@ on:
       - 'main'
       # Match release branches (inkless-X.Y) only; release-prep and sync branches get CI from their PRs.
       - 'inkless-[0-9]+.[0-9]+'
+      - 'aiven-patches/**'
 
   schedule:
     - cron: '0 0 * * 6,0'    # Run on Saturday and Sunday at midnight UTC
@@ -35,6 +36,7 @@ on:
       - 'trunk'
       - '4.3'
       - '4.4'
+      - 'aiven-patches/**'
 
 concurrency:
   # Keyed on the event so a push does not cancel a scheduled or manual run on the same ref.
